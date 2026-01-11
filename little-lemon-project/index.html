@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon - Chicago Mediterranean Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700;800&family=Markazi+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <img src="assets/icons/Logo.svg" alt="Little Lemon" class="logo-img">
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#order">Order Online</a></li>
+            <li><img src="assets/icons/Basket.svg" class="basket-icon" alt="Basket"></li>
+        </ul>
+        <img src="assets/icons/__icon__hamburger_menu.svg" class="hamburger-menu" alt="Menu">
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Little Lemon</h1>
+            <h2 class="hero-subtitle">Chicago</h2>
+            <p class="hero-description">
+                We are a family owned Mediterranean restaurant, focused on traditional recipes served with a modern twist.
+            </p>
+            <button class="reserve-btn" onclick="document.getElementById('reservations').scrollIntoView({behavior: 'smooth'})">
+                Reserve a Table
+            </button>
+        </div>
+        <div class="hero-image">
+            <img src="assets/images/restauranfood.jpg" alt="Mediterranean cuisine">
+        </div>
+    </section>
+
+    <!-- Specials Section -->
+    <section class="specials" id="menu">
+        <div class="specials-header">
+            <h2 class="specials-title">This weeks specials!</h2>
+            <button class="menu-btn">Online Menu</button>
+        </div>
+        <div class="specials-grid">
+            <div class="special-card">
+                <div class="special-image-container">
+                    <img src="assets/images/greek_salad.jpg" class="special-image" alt="Greek salad">
+                </div>
+                <div class="special-content">
+                    <div class="special-header">
+                        <h3 class="special-name">Greek salad</h3>
+                        <span class="special-price">$12.99</span>
+                    </div>
+                    <p class="special-description">
+                        The famous greek salad of crispy lettuce, peppers, olives and our Chicago style feta cheese, garnished with crunchy garlic and rosemary croutons.
+                    </p>
+                    <div class="order-delivery">
+                        <span>Order a delivery</span>
+                        <img src="assets/icons/Basket.svg" class="delivery-icon" alt="Delivery">
+                    </div>
+                </div>
+            </div>
+
+            <div class="special-card">
+                <div class="special-image-container">
+                    <img src="assets/images/bruchetta.svg" class="special-image" alt="Bruchetta">
+                </div>
+                <div class="special-content">
+                    <div class="special-header">
+                        <h3 class="special-name">Bruchetta</h3>
+                        <span class="special-price">$ 5.99</span>
+                    </div>
+                    <p class="special-description">
+                        Our Bruschetta is made from grilled bread that has been smeared with garlic and seasoned with salt and olive oil.
+                    </p>
+                    <div class="order-delivery">
+                        <span>Order a delivery</span>
+                        <img src="assets/icons/Basket.svg" class="delivery-icon" alt="Delivery">
+                    </div>
+                </div>
+            </div>
+
+            <div class="special-card">
+                <div class="special-image-container">
+                    <img src="assets/images/lemon_dessert.jpg" class="special-image" alt="Lemon Dessert">
+                </div>
+                <div class="special-content">
+                    <div class="special-header">
+                        <h3 class="special-name">Lemon Dessert</h3>
+                        <span class="special-price">$ 5.00</span>
+                    </div>
+                    <p class="special-description">
+                        This comes straight from grandma's recipe book, every last ingredient has been sourced and is as authentic as can be imagined.
+                    </p>
+                    <div class="order-delivery">
+                        <span>Order a delivery</span>
+                        <img src="assets/icons/Basket.svg" class="delivery-icon" alt="Delivery">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <h2>Little Lemon</h2>
+            <h3>Chicago</h3>
+            <p>
+                Little Lemon opened in 1995 by two Italian brothers, Adrian and Mario. 
+                Despite the city's diversity, the two brothers recognized the lack of Mediterranean cuisine in Chicago, 
+                and were inspired to bring the flavors of their hometown in Italy to the people of Chicago.
+            </p>
+            <p>
+                The two brothers continue to oversee the Little Lemon restaurant, nearly thirty years later.
+            </p>
+        </div>
+        <div class="about-images">
+            <img src="assets/images/Mario_and_Adrian_A.jpg" alt="Mario and Adrian" class="about-img-1">
+            <img src="assets/images/Mario_and_Adrian_b.jpg" alt="Mario and Adrian cooking" class="about-img-2">
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="reservations">
+        <div class="booking-container">
+            <h2 class="booking-title">Reserve a Table</h2>
+            <p class="booking-subtitle">Book your experience at Little Lemon</p>
+            
+            <form class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">Number of guests</label>
+                        <select id="guests" required>
+                            <option value="">Select</option>
+                            <option value="1">1 person</option>
+                            <option value="2">2 people</option>
+                            <option value="3">3 people</option>
+                            <option value="4">4 people</option>
+                            <option value="5">5 people</option>
+                            <option value="6">6 people</option>
+                            <option value="7">7 people</option>
+                            <option value="8">8+ people</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Seating</label>
+                        <div class="seating-options">
+                            <div class="seating-option" onclick="selectSeating(this, 'indoor')">
+                                Indoor
+                            </div>
+                            <div class="seating-option" onclick="selectSeating(this, 'outdoor')">
+                                Outdoor
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="occasion">Occasion (Optional)</label>
+                    <select id="occasion">
+                        <option value="">Select</option>
+                        <option value="birthday">Birthday</option>
+                        <option value="anniversary">Anniversary</option>
+                        <option value="business">Business</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Special requests</label>
+                    <textarea id="comments" rows="2" placeholder="Dietary restrictions, accessibility needs, etc."></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" placeholder="(555) 123-4567" required>
+                </div>
+
+                <button type="submit" class="submit-booking">Reserve a table</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="assets/icons/Logo.svg" alt="Little Lemon" class="footer-logo">
+            </div>
+            <div class="footer-section">
+                <h3>Doormat Navigation</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservations">Reservations</a>
+                <a href="#order">Order Online</a>
+                <a href="#login">Login</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>123 Town Street<br>Chicago, IL 60601</p>
+                <p>Phone: (312) 593-2744</p>
+                <p>Email: info@littlelemon.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Social Media</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Little Lemon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
